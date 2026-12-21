@@ -1,7 +1,4 @@
-<div align="center">
-
-<img src="assets/banner.svg">
-
+<div align="center
 <a href="https://rawme.vercel.app/articles"><b>Articles</b></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://rawme.vercel.app/art"><b>Artwork</b></a>
